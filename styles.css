@@ -1,0 +1,133 @@
+/* Peach & Blue theme */
+:root{
+  --peach:#ffd1c1;
+  --peach-600:#ffb39a;
+  --blue:#2b6cb0;
+  --blue-600:#1e4f86;
+  --ink:#1a202c;
+  --muted:#4a5568;
+  --bg:#fffaf8;
+  --card:#ffffff;
+  --ring:#88b0e7;
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  height:100%;
+}
+
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  margin:0;
+  padding:2rem 1rem 4rem;
+  max-width: 760px;
+  margin-inline:auto;
+  line-height:1.6;
+  color:var(--ink);
+  background:linear-gradient(180deg, var(--bg), #fff);
+}
+
+.site-title{
+  text-align:center;
+  margin:0 0 1.5rem;
+  padding-bottom:.75rem;
+  color:var(--blue);
+  border-bottom:4px solid var(--peach-600);
+}
+
+form{
+  background:var(--card);
+  border:1px solid #eee;
+  border-radius:16px;
+  padding:1.25rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.06);
+}
+
+label{
+  display:block;
+  font-weight:600;
+  margin:.5rem 0 .25rem;
+}
+
+.req{
+  color:var(--blue);
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea{
+  width:100%;
+  padding:.8rem .9rem;
+  border:2px solid #e5e7eb;
+  border-radius:12px;
+  outline:none;
+  transition:border-color .15s, box-shadow .15s, background .15s;
+  background:#fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+  border-color:var(--blue);
+  box-shadow:0 0 0 4px color-mix(in oklab, var(--ring) 30%, transparent);
+}
+
+.checkbox-row{
+  display:flex;
+  gap:.6rem;
+  align-items:center;
+  margin-top:.5rem;
+  margin-bottom:.75rem;
+}
+
+#publishBtn{
+  display:inline-block;
+  margin-top:.25rem;
+  padding:.8rem 1.1rem;
+  border:none;
+  border-radius:999px;
+  background:linear-gradient(135deg, var(--blue), var(--blue-600));
+  color:white;
+  font-weight:700;
+  letter-spacing:.3px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(43,108,176,.25);
+}
+
+#publishBtn:hover{
+  transform:translateY(-1px);
+}
+
+#publishBtn:active{
+  transform:translateY(0);
+}
+
+#preview{
+  margin-top:2rem;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid #eee;
+  border-radius:16px;
+  padding:1.25rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.06);
+}
+
+.muted{color:var(--muted);margin-top:-.25rem}
+.tag{
+  display:inline-block;
+  margin-top:.25rem;
+  background:var(--peach);
+  color:var(--blue-600);
+  padding:.25rem .6rem;
+  border-radius:999px;
+  font-weight:600;
+}
+
+/* Small screens */
+@media (max-width:560px){
+  body{padding:1rem}
+}

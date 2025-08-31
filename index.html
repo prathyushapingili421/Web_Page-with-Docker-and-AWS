@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HW1-Prathyusha Reddy Pingili</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Largest heading for the blog topic -->
+  <h1 class="site-title">Create a Blog Post</h1>
+
+  <!-- Blog form -->
+  <form id="blogForm" novalidate>
+    <!-- a. Blog title -->
+    <label for="blogTitle">Blog Title <span class="req">*</span></label>
+    <input
+      type="text"
+      id="blogTitle"
+      name="blogTitle"
+      placeholder="Enter the title of your blog"
+      required
+      autofocus
+    />
+
+    <!-- b. Author name -->
+    <label for="authorName">Author Name <span class="req">*</span></label>
+    <input
+      type="text"
+      id="authorName"
+      name="authorName"
+      placeholder="Enter your name"
+      required
+    />
+
+    <!-- c. Email -->
+    <label for="authorEmail">Email <span class="req">*</span></label>
+    <input
+      type="email"
+      id="authorEmail"
+      name="authorEmail"
+      placeholder="Enter your email"
+      required
+    />
+
+    <!-- d. Blog content -->
+    <label for="blogContent">Content <span class="req">*</span></label>
+    <textarea
+      id="blogContent"
+      name="blogContent"
+      placeholder="Write your content here…"
+      required
+      rows="8"
+    ></textarea>
+
+    <!-- e. Category dropdown -->
+    <label for="category">Category</label>
+    <select id="category" name="category" required>
+      <option value="" disabled selected>Select a category</option>
+      <option value="Technology">Technology</option>
+      <option value="Lifestyle">Lifestyle</option>
+      <option value="Travel">Travel</option>
+      <option value="Education">Education</option>
+    </select>
+
+    <!-- f. Terms checkbox -->
+    <div class="checkbox-row">
+      <input type="checkbox" id="agree" name="agree" required />
+      <label for="agree">I agree to the terms and conditions.</label>
+    </div>
+
+    <!-- g. Submit -->
+    <button type="submit" id="publishBtn">Publish Blog</button>
+  </form>
+
+  <!-- Where we render a preview after submit (optional helper for Part II JS) -->
+<section id="preview" aria-live="polite" hidden>
+  <h2>Preview</h2>
+  <article class="card">
+    <h3 id="pTitle"></h3>
+    <p class="muted" id="pMeta"></p>
+    <p id="pContent"></p>
+    <p class="tag" id="pCategory"></p>
+  </article>
+</section>
+
+  <!-- Script tag for Part II (separate JS file) -->
+  <script src="app.js"></script>
+</body>
+</html>
